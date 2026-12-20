@@ -1,0 +1,16 @@
+,value
+"no-ID revenue, prior LTM (net)",1062564.94
+"no-ID revenue, current LTM (net)",1403402.8599999999
+no-ID change (net),340837.9199999999
+"no-ID share of revenue, prior",0.11564932140255017
+"no-ID share of revenue, current",0.15008135844240317
+"price premium same products, prior",0.7336611231554735
+"price premium same products, current",0.7781712644383019
+"products with ratio 1.9 to 2.1, current",0.5129434324065196
+"single-unit median ratio, current",1.968
+runs observed,3949.0
+runs expected if random,5335.753281653747
+invoices change,-0.14184397163120566
+average invoice change,0.5404279169672759
+"Sunday share of invoices, no-ID",0.027758501040943788
+"Sunday share of invoices, with ID",0.13060472388184713

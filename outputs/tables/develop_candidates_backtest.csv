@@ -1,0 +1,8 @@
+ranking,AUC
+Order days in the last 6 months of the year,0.7315071025791143
+Order days in the year,0.6987998027917295
+Shorter median gap between orders,0.6924121036575972
+Revenue in the year,0.670352509783379
+Fewer days since last order,0.6417465257449234
+Simple rank: order days in last 6 months + order days + shorter gap,0.7643962037407943
+Model using all of these (cross-validated),0.784731765938434

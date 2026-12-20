@@ -1,0 +1,9 @@
+,value
+regular customers in the test (with orders in both year-ago windows),472.0
+  of which still buying at the snapshot,458.0
+  already stopped at the snapshot (go to List 2),14.0
+share of still-buying regular customers that fell by half or more,0.30131004366812225
+list size at 20%,92.0
+share of the list that then fell,0.5760869565217391
+share of all customers who fell that the list contains,0.38405797101449274
+AUC of the ranking (0.5 = chance),0.7528645833333334

@@ -1,0 +1,11 @@
+cut,group,orders prior,orders current,change %
+season,Dec to Feb,2844,3041,6.926863572433195
+season,Mar to May,3373,3227,-4.328490957604503
+season,Jun to Aug,3453,3087,-10.599478714161602
+season,Sep to Nov,5374,4419,-17.77074804614812
+country,"UK customers (2,482)",13816,12459,-9.821945570353218
+country,non-UK customers (226),1228,1315,7.08469055374592
+prior-year spend (biased),under £500 (717),1109,1649,48.692515779981974
+prior-year spend (biased),"£500 to £2K (1,188)",4428,4219,-4.719963866305332
+prior-year spend (biased),£2K to £10K (706),6254,5201,-16.837224176527023
+prior-year spend (biased),over £10K (97),3253,2705,-16.845988318475257

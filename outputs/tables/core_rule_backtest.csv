@@ -1,0 +1,12 @@
+,value
+regular customers with orders in both year-ago windows,472.0
+fell to half or less of the same months a year earlier,152.0
+  of which stopped completely,31.0
+customers the rule flagged,95.0
+  share of regular customers flagged %,20.127118644067796
+precision: flagged customers who then fell by half or more %,61.05263157894737
+not flagged: share who fell by half or more %,24.93368700265252
+recall: customers who fell that the rule had flagged %,38.15789473684211
+revenue lost by customers who fell by half or more (£),407953.61
+  of which at flagged customers (£),226842.74
+share of that loss at flagged customers %,55.605033131095475

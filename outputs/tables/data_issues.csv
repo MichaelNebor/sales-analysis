@@ -1,0 +1,6 @@
+issue,rows,share of rows,net revenue,share of net revenue,handling
+Credit notes (invoice starts with C),19165,0.018342380901336844,-1465303.66,-0.07748926987321501,Kept in revenue as negatives; excluded from order counts
+Zero or negative price,6029,0.005770217294764406,-158676.14,-0.008391228774314294,Excluded from sales
+"Non-product stock codes (POST, M, D, fees, ...)",5992,0.005734805445385358,-70366.51199999999,-0.0037211738339647782,Excluded from product analysis and revenue definitions
+No Customer ID,235287,0.22518777850941,2566093.08,0.13570202861290168,Kept for company totals; excluded from customer metrics; never imputed
+Exact duplicate rows,11812,0.011304993645008652,54228.42,0.002867747339263488,Kept; repeated lines are combined by summing quantity so credits still offset them

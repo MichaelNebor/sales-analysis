@@ -1,0 +1,11 @@
+,value
+invoices tested,38700.0
+no-ID share of invoices,0.0744702842377261
+runs observed,3949.0
+runs expected if random,5335.753281653747
+z-score,-51.14173323320156
+average no-ID run (invoices),1.4599797365754812
+average no-ID run if random,1.0804623373722708
+longest no-ID run (invoices),18.0
+no-ID runs of 2 or more,424.0
+no-ID runs,1974.0

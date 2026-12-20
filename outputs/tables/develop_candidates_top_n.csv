@@ -1,0 +1,10 @@
+ranking,list size,share who became regular,share of all who became regular
+order days in the last 6 months (single signal),100,0.3,0.18072289156626506
+order days in the last 6 months (single signal),200,0.275,0.3313253012048193
+order days in the last 6 months (single signal),300,0.22666666666666666,0.40963855421686746
+simple rank: order days in last 6 months + order days + shorter gap,100,0.36,0.21686746987951808
+simple rank: order days in last 6 months + order days + shorter gap,200,0.28,0.3373493975903614
+simple rank: order days in last 6 months + order days + shorter gap,300,0.24333333333333335,0.4397590361445783
+"model, all features (cross-validated)",100,0.42,0.25301204819277107
+"model, all features (cross-validated)",200,0.315,0.3795180722891566
+"model, all features (cross-validated)",300,0.27,0.4879518072289157

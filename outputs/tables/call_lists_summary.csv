@@ -1,0 +1,5 @@
+list,customers,revenue_last_12m,revenue_prior_12m,called_arm,hold_out_arm,evidence
+1 Protect,98,296392.0,378142.79,50,48,Backtest at 1 Jun 2011: 58% of the list fell by half or more vs 30% of all still-buying regular customers; list contains 38% of those who fell
+2 Win back,104,70454.55,497064.3,53,51,None possible in advance (customers have already stopped); revenue shown is what they brought in their best year
+3 Sell more,100,391159.21,324017.79,51,49,"Pair attach rates (notebook 06); about 14% of such customers buy the companion on their own, so the added value of a recommendation is unmeasured"
+4 Develop,100,191665.92,100445.25,51,49,Backtest on last year's occasional customers: 36% of the top 100 became regular vs 7.8% of all

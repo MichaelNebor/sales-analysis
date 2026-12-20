@@ -1,0 +1,19 @@
+# data is never committed: each reader downloads it themselves
+data/raw/
+data/processed/
+*.xlsx
+*.parquet
+*.zip
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.pyc
+.DS_Store
+# call lists contain customer ID numbers
+outputs/call_lists/
+# per-customer tables list customer ID numbers
+outputs/tables/bridge_by_customer.csv
+outputs/tables/pilot_assignment.csv
+.pytest_cache/
+outputs/tables/core_flagged_now.csv
