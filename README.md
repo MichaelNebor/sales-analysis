@@ -1,6 +1,6 @@
 # Commercial diligence on a B2B wholesaler: where is revenue going, and what is it worth to fix?
 
-**Read the write-up:** [`docs/Sales_Analysis_Guide.pdf`](docs/Sales_Analysis_Guide.pdf) is a complete guide to what the project found and how, written for someone who has not seen the data. The data is the public [Online Retail II](https://doi.org/10.24432/C5CG6D) set from the UCI Machine Learning Repository.
+**Read the write-up:** [`docs/Sales_Analysis_Guide.pdf`](docs/Sales_Analysis_Guide.pdf) is a complete guide to what the project found and how, written for someone who has not seen the data. The data is the public [Online Retail II](https://archive.ics.uci.edu/dataset/502/online+retail+ii) set from the UCI Machine Learning Repository.
 
 A mock commercial-diligence analysis of a UK online gift wholesaler, using the public *Online Retail II* data (about 1.04 million invoice lines, Dec 2009 to Dec 2011). It asks the question an investor would ask before buying: **revenue is flat, so what is moving underneath, and which levers are worth pursuing?**
 
@@ -32,7 +32,7 @@ The core-restoration pool is a measured shortfall (six months against the same m
 
 ## How to run it (every notebook runs on its own)
 
-1. Download *Online Retail II* from UCI (https://doi.org/10.24432/C5CG6D) and put `online_retail_II.xlsx` in `data/raw/`. The data is not in this repo.
+1. Download *Online Retail II* from UCI (https://archive.ics.uci.edu/dataset/502/online+retail+ii) and put `online_retail_II.xlsx` in `data/raw/`. The data is not in this repo.
 2. `pip install -r requirements.txt`
 3. Open any notebook in `notebooks/`, or run everything with `python run_all.py` (about 1 to 3 minutes).
 
@@ -88,7 +88,7 @@ run_all.py          runs notebooks 01 to 10 in order
 scripts/            noid_monthly_chart.py: monthly no-ID revenue, current year against prior year (run after run_all.py)
 ```
 
-Author: Michael Nebor. Data: Chen, D. (2012). *Online Retail II*, UCI Machine Learning Repository. https://doi.org/10.24432/C5CG6D
+Author: Michael Nebor. Data: Chen, D. (2012). *Online Retail II*, UCI Machine Learning Repository. https://archive.ics.uci.edu/dataset/502/online+retail+ii
 
 
 ## Notes

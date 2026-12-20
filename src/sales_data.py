@@ -34,7 +34,7 @@ def _read_excel(path: pathlib.Path) -> pd.DataFrame:
         raise FileNotFoundError(
             f"Raw data not found at {path}.\n"
             "Download 'Online Retail II' from the UCI Machine Learning Repository "
-            "(https://doi.org/10.24432/C5CG6D), unzip it, and put online_retail_II.xlsx in data/raw/ "
+            "(https://archive.ics.uci.edu/dataset/502/online+retail+ii), unzip it, and put online_retail_II.xlsx in data/raw/ "
             "(or set the RETAIL_XLSX environment variable)."
         )
     sheets = pd.read_excel(path, sheet_name=None)
