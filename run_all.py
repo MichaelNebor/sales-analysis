@@ -9,7 +9,7 @@ ROOT = pathlib.Path(__file__).resolve().parent
 NOTEBOOKS = ["01_cleaning_and_data_issues", "02_sales_and_concentration", "03_revenue_bridge",
              "04_unidentified_sales", "05_customer_types_and_frequency", "06_cross_sell",
              "07_revenue_contraction_diagnostics", "08_growth_plan", "09_call_lists",
-             "10_why_customers_buy_less"]
+             "10_why_customers_buy_less", "11_price_volume_mix"]
 
 sys.path.insert(0, str(ROOT / "src"))
 import sales_data as sd
