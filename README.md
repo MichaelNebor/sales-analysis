@@ -1,4 +1,4 @@
-# Commercial diligence on a B2B wholesaler: where is revenue going, and what is it worth to fix?
+# Customer retention and revenue bridge for a UK wholesaler
 
 **Read the write-up:** [`docs/Sales_Analysis_Guide.pdf`](docs/Sales_Analysis_Guide.pdf) is a complete guide to what the project found and how, written for someone who has not seen the data. The data is the public [Online Retail II](https://archive.ics.uci.edu/dataset/502/online+retail+ii) set from the UCI Machine Learning Repository.
 
